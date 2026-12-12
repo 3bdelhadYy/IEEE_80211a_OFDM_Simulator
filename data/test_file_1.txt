@@ -1,0 +1,32 @@
+[SEG-001] CIE 478 IEEE 802.11a OFDM Physical Layer Verification Payload. 
+[SEG-002] Subcarriers: 64 total (48 data, 4 pilots at +/-7,+/-21, 12 null). 
+[SEG-003] Cyclic prefix: 16 samples (0.8 us) eliminates indoor multipath ISI. 
+[SEG-004] FEC: K=7 convolutional code (g0=133, g1=171), rates 1/2, 2/3, 3/4. 
+[SEG-005] Equalization: Zero-Forcing (ZF) vs Wiener (LMMSE) across 6..54 Mbps. 
+[SEG-006] Packet segment integrity check with ASCII text and numbers 0123456789! 
+[SEG-007] CIE 478 IEEE 802.11a OFDM Physical Layer Verification Payload. 
+[SEG-008] Subcarriers: 64 total (48 data, 4 pilots at +/-7,+/-21, 12 null). 
+[SEG-009] Cyclic prefix: 16 samples (0.8 us) eliminates indoor multipath ISI. 
+[SEG-010] FEC: K=7 convolutional code (g0=133, g1=171), rates 1/2, 2/3, 3/4. 
+[SEG-011] Equalization: Zero-Forcing (ZF) vs Wiener (LMMSE) across 6..54 Mbps. 
+[SEG-012] Packet segment integrity check with ASCII text and numbers 0123456789! 
+[SEG-013] CIE 478 IEEE 802.11a OFDM Physical Layer Verification Payload. 
+[SEG-014] Subcarriers: 64 total (48 data, 4 pilots at +/-7,+/-21, 12 null). 
+[SEG-015] Cyclic prefix: 16 samples (0.8 us) eliminates indoor multipath ISI. 
+[SEG-016] FEC: K=7 convolutional code (g0=133, g1=171), rates 1/2, 2/3, 3/4. 
+[SEG-017] Equalization: Zero-Forcing (ZF) vs Wiener (LMMSE) across 6..54 Mbps. 
+[SEG-018] Packet segment integrity check with ASCII text and numbers 0123456789! 
+[SEG-019] CIE 478 IEEE 802.11a OFDM Physical Layer Verification Payload. 
+[SEG-020] Subcarriers: 64 total (48 data, 4 pilots at +/-7,+/-21, 12 null). 
+[SEG-021] Cyclic prefix: 16 samples (0.8 us) eliminates indoor multipath ISI. 
+[SEG-022] FEC: K=7 convolutional code (g0=133, g1=171), rates 1/2, 2/3, 3/4. 
+[SEG-023] Equalization: Zero-Forcing (ZF) vs Wiener (LMMSE) across 6..54 Mbps. 
+[SEG-024] Packet segment integrity check with ASCII text and numbers 0123456789! 
+[SEG-025] CIE 478 IEEE 802.11a OFDM Physical Layer Verification Payload. 
+[SEG-026] Subcarriers: 64 total (48 data, 4 pilots at +/-7,+/-21, 12 null). 
+[SEG-027] Cyclic prefix: 16 samples (0.8 us) eliminates indoor multipath ISI. 
+[SEG-028] FEC: K=7 convolutional code (g0=133, g1=171), rates 1/2, 2/3, 3/4. 
+[SEG-029] Equalization: Zero-Forcing (ZF) vs Wiener (LMMSE) across 6..54 Mbps. 
+[SEG-030] Packet segment integrity check with ASCII text and numbers 0123456789! 
+[SEG-031] CIE 478 IEEE 802.11a OFDM Physical Layer Verification Payload. 
+[SEG-032] Subcarriers: 64 total (48 data, 4 pilots at +/-7,+/-21, 12 null). 

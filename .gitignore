@@ -1,0 +1,18 @@
+# MATLAB autosave, backup, and compiled artifacts
+*.asv
+*.m~
+*.autosave
+*.mex*
+*.slxc
+*.mat
+slprj/
+codegen/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+
+# Temporary helper folders
+.copilot_tmp/
